@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <text
+    x="512"
+    y="560"
+    font-family="'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
+    font-size="520"
+    font-weight="900"
+    text-anchor="middle"
+    fill="white"
+    letter-spacing="-10"
+  >42</text>
+  <text
+    x="512"
+    y="658"
+    font-family="'SF Pro Text', 'Helvetica Neue', Arial, sans-serif"
+    font-size="72"
+    font-weight="600"
+    text-anchor="middle"
+    fill="white"
+    fill-opacity="0.70"
+    letter-spacing="8"
+  >LEAP YEAR</text>
+</svg>

@@ -1,0 +1,696 @@
+{
+  "generated_at": "2026-04-11T14:07:32Z",
+  "framed_dir": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone",
+  "output_dir": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/review-iphone",
+  "approval_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/review-iphone/approved.json",
+  "summary": {
+    "total": 40,
+    "ready": 0,
+    "missing_raw": 40,
+    "invalid_size": 0,
+    "approved": 0,
+    "pending_approval": 40
+  },
+  "entries": [
+    {
+      "key": "ar|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ar",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ar/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ar/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ar|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ar",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ar/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ar/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ar|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ar",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ar/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ar/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ar|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ar",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ar/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ar/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "de|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "de",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/de/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "de/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "de|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "de",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/de/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "de/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "de|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "de",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/de/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "de/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "de|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "de",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/de/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "de/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "en|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "en",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/en/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "en/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "en|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "en",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/en/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "en/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "en|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "en",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/en/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "en/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "en|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "en",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/en/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "en/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "es|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "es",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/es/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "es/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "es|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "es",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/es/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "es/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "es|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "es",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/es/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "es/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "es|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "es",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/es/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "es/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "fr|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "fr",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/fr/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "fr/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "fr|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "fr",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/fr/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "fr/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "fr|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "fr",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/fr/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "fr/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "fr|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "fr",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/fr/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "fr/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "it|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "it",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/it/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "it/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "it|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "it",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/it/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "it/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "it|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "it",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/it/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "it/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "it|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "it",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/it/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "it/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ja|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ja",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ja/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ja/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ja|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ja",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ja/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ja/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ja|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ja",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ja/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ja/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ja|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ja",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ja/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ja/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ko|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ko",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ko/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ko/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ko|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ko",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ko/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ko/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ko|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "ko",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ko/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "ko/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "ko|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "ko",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/ko/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "ko/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "pt-BR|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "pt-BR",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/pt-BR/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "pt-BR/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "pt-BR|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "pt-BR",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/pt-BR/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "pt-BR/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "pt-BR|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "pt-BR",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/pt-BR/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "pt-BR/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "pt-BR|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "pt-BR",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/pt-BR/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "pt-BR/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "zh-Hans|dark|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "zh-Hans",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/zh-Hans/dark/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "zh-Hans/dark/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "zh-Hans|dark|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "zh-Hans",
+      "device": "dark",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/zh-Hans/dark/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "zh-Hans/dark/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "zh-Hans|light|01-WeekView-iphone-17-pro",
+      "screenshot_id": "01-WeekView-iphone-17-pro",
+      "locale": "zh-Hans",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/zh-Hans/light/01-WeekView-iphone-17-pro.png",
+      "framed_relative_path": "zh-Hans/light/01-WeekView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    },
+    {
+      "key": "zh-Hans|light|02-DaysView-iphone-17-pro",
+      "screenshot_id": "02-DaysView-iphone-17-pro",
+      "locale": "zh-Hans",
+      "device": "light",
+      "framed_path": "/Users/arthur/Developer/WhichWeek/appstore/screenshots/framed/iphone/zh-Hans/light/02-DaysView-iphone-17-pro.png",
+      "framed_relative_path": "zh-Hans/light/02-DaysView-iphone-17-pro.png",
+      "width": 1206,
+      "height": 2622,
+      "display_types": [
+        "APP_IPHONE_61"
+      ],
+      "valid_app_store_size": true,
+      "status": "missing_raw",
+      "approved": false,
+      "approval_state": "pending"
+    }
+  ]
+}
